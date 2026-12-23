@@ -1,1 +1,4 @@
-# emberford-site
+# Welcome
+
+- [Privacy Policy](privacy.html)
+- [Support](support.html)
