@@ -1,6 +1,6 @@
 # Emberford Privacy Policy
 
-Last updated: December 23, 2026
+Last updated: December 27, 2026
 
 Emberford is an iPhone app made by Dmitrii Zaitsev ("we"). Emberford does not require an account, operate its own servers, use advertising, or collect personal data through in-app analytics. Your town progress and sleep schedule are stored on your device and, when enabled, in your private iCloud account. We do not have access to this information. All health information accessed through Apple Health is processed exclusively on your device.
 
@@ -22,15 +22,13 @@ Emberford offers optional in-app purchases, such as cosmetic packs and an Emberf
 
 We don't require an account, show ads, track you, or use analytics or third-party code that collects data. If you've chosen in your iPhone's Settings to share analytics with app developers, Apple may send us diagnostic and crash reports. Emberford connects to the internet for iCloud sync and purchases, which Apple handles.
 
-## Apple Health
+## Sleep and activity data
 
-With your permission, Emberford reads sleep data from Apple Health. This includes periods spent in bed, asleep or awake, naps, sleep stages (Core, Deep and REM), and information about the app or device that recorded the data.
+With your permission, Emberford reads sleep records from Apple Health, including sleep times, sleep stages and their recording sources. When sufficient sleep data is unavailable, Emberford can use your iPhone's motion activity history to estimate your sleep times.
 
-Emberford uses this information to provide your personalized Night Review, including your night score, rhythm score, energy forecast and bedtime suggestions. These insights are estimates intended for general wellness purposes and do not constitute medical advice.
+This information is used to provide personalized sleep insights and suggestions. All processing takes place on your iPhone. Emberford does not retain raw motion activity history, upload sleep data or derived insights to iCloud, share them with third parties, or use them for advertising or marketing. Emberford does not write to Apple Health.
 
-Emberford only reads data from Apple Health and does not add or modify any records. All processing takes place on your iPhone. Emberford does not upload your sleep data or derived insights to iCloud, transmit them to us or third parties, or use them for advertising or marketing.
-
-You can revoke Emberford's access to your sleep data at any time through the Health app.
+You can revoke access at any time through the Health app or your iPhone's Motion & Fitness privacy settings.
 
 ## Deleting your data
 
