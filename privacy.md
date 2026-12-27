@@ -7,7 +7,7 @@ Emberford is an iPhone app made by Dmitrii Zaitsev ("we"). Emberford does not re
 ## What stays on your iPhone
 
 - Your sleep schedule and app settings, apart from the schedule backup described below.
-- A log of night events, used to judge whether a night was kept.
+- A log of night events, used to judge whether a night was kept and to help estimate your sleep times.
 - The apps you chose to block. Apple's Screen Time gives Emberford opaque identifiers for them, so Emberford can't see which apps they are or how you use them. Screen Time information stays on your iPhone and is used only to block those apps at bedtime.
 
 ## What syncs to your iCloud
@@ -26,9 +26,11 @@ We don't require an account, show ads, track you, or use analytics or third-part
 
 With your permission, Emberford reads sleep records from Apple Health, including sleep times, sleep stages and their recording sources. When sufficient sleep data is unavailable, Emberford can use your iPhone's motion activity history to estimate your sleep times.
 
-This information is used to provide personalized sleep insights and suggestions. All processing takes place on your iPhone. Emberford does not retain raw motion activity history, upload sleep data or derived insights to iCloud, share them with third parties, or use them for advertising or marketing. Emberford does not write to Apple Health.
+This information is used to provide personalized sleep insights and suggestions. These insights are estimates intended for general wellness purposes and do not constitute medical advice. All processing takes place on your iPhone. Emberford does not retain raw motion activity history, upload sleep data or derived insights to iCloud, share them with third parties, or use them for advertising or marketing. Emberford does not write to Apple Health.
 
 You can revoke access at any time through the Health app or your iPhone's Motion & Fitness privacy settings.
+
+Estimated sleep times and your edits are saved on your iPhone and remain there if you revoke access. Deleting Emberford removes them.
 
 ## Deleting your data
 
